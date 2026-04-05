@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/game?path=:path*"
+    }
+  ],
+  "functions": {
+    "api/**/*.py": {
+      "excludeFiles": "{assets/**,__pycache__/**,server.py,render.yaml}"
+    }
+  }
+}
